@@ -1,0 +1,20 @@
+# Impostazioni locali delle CLI (non condivise)
+.claude/settings.local.json
+.gemini/settings.local.json
+
+# Dipendenze
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Variabili d'ambiente / segreti
+.env
+.env.local
+*.local
+
+# Log e file temporanei
+*.log
+.DS_Store
+Thumbs.db

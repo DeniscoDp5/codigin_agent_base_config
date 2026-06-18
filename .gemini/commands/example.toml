@@ -1,0 +1,6 @@
+# Comando di esempio per Gemini CLI.
+# Si invoca con /example <argomenti> e si trova nel namespace del file.
+# Sostituiscilo con i tuoi slash command.
+
+description = "Comando di esempio. Sostituiscilo con i tuoi slash command."
+prompt = "Esegui il task richiesto: {{args}}"
